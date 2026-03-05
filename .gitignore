@@ -1,0 +1,8 @@
+@"
+.env
+.env.local
+*.token
+.secrets
+__pycache__/
+*.pyc
+"@ | Out-File -Encoding UTF8 .gitignore
