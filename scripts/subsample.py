@@ -23,7 +23,7 @@ def subsample_dataset():
     try:
         tokenizer = AutoTokenizer.from_pretrained(
             "mistralai/Mistral-7B-Instruct-v0.3",
-            token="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"  # Replace with your Hugging Face token
+            token=""  # Replace with your Hugging Face token
         )
         if tokenizer.pad_token is None:
             tokenizer.pad_token = tokenizer.eos_token

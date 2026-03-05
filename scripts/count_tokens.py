@@ -4,7 +4,7 @@ import csv
 from transformers import AutoTokenizer
 
 # Define directories with normalized paths for Windows
-DATASET_DIR = os.path.normpath(r'C:\\Users\\Chivukula\\100daysofcode\\Text_2_CAD_private\\prompt2cad\\deepcad_derived\\data\\data_annotation')
+DATASET_DIR = os.path.normpath(r'')
 DATASET_FILE = os.path.normpath(os.path.join(DATASET_DIR, 'dataset.jsonl'))
 OUTPUT_CSV = os.path.normpath(os.path.join(DATASET_DIR, 'token_lengths.csv'))
 
@@ -14,7 +14,7 @@ def analyze_tokens():
     Saves results to a CSV file with columns: uid, prompt_level, prompt_tokens, output_tokens.
     """
     # Initialize tokenizer
-    tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.3", token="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")
+    tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.3", token="")
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
 
